@@ -1,6 +1,10 @@
-# LeetCode 3884. First Matching Character From Both Ends (Easy)
+# LeetCode 3884. First Matching Character From Both Ends
 
 https://leetcode.com/problems/first-matching-character-from-both-ends/
+
+**Difficulty: Easy**
+**Pattern:** two pointers walking in from both ends
+**Time:** O(n) · **Space:** O(1)
 
 ## The question, in plain words
 
@@ -33,14 +37,22 @@ flowchart TD
     F -->|YES| G[Return -1. No position matched]
 ```
 
-## The idea in one line
+## The answer
 
-Walk from the left, compare each letter with its mirror, and the first equal pair is the answer.
+**Answer for the sample: 1.** In the string "abccbx", position 1 holds the letter b, and its mirror position 4 also holds the letter b. No position before it matches its mirror, so the first matching position, and the answer the code returns, is 1.
 
-**Pattern:** two pointers walking in from both ends
-**Time:** O(n) · **Space:** O(1)
+The full accepted solution:
 
-## Code
+```java
+class Solution {
+    public int firstMatchingIndex(String s) {
+        int n = s.length();
+        for (int i = 0; i < n; i++) {
+            if (s.charAt(i) == s.charAt(n - 1 - i)) return i;
+        }
+        return -1;
+    }
+}
+```
 
-- Java: [LeetCode-3884-First-Matching-Character-From-Both-Ends.java](LeetCode-3884-First-Matching-Character-From-Both-Ends.java)
-- Python: [leetcode_3884_first_matching_character_from_both_ends.py](leetcode_3884_first_matching_character_from_both_ends.py)
+Code files: [Java](LeetCode-3884-First-Matching-Character-From-Both-Ends.java) · [Python](leetcode_3884_first_matching_character_from_both_ends.py)
