@@ -3,6 +3,7 @@
 https://leetcode.com/problems/first-matching-character-from-both-ends/
 
 **Difficulty: Easy**
+**Problem type: Strings**
 **Pattern:** two pointers walking in from both ends
 **Time:** O(n) · **Space:** O(1)
 
