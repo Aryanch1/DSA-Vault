@@ -2,8 +2,20 @@
  * GeeksforGeeks: Detect Cycle in a Directed Graph (Medium)
  * https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
  *
- * Kahn's topological sort: if the topo order covers every vertex there is
- * no cycle; a short order means the remaining vertices sit on a cycle.
+ * QUESTION
+ * Given a directed graph with V vertices and its adjacency list, return
+ * true if the graph contains a cycle, otherwise false.
+ *
+ * HOW I SOLVED IT (workflow)
+ * 1. A directed graph has a cycle exactly when it has no topological
+ *    order, so I turned the question into: can I order every vertex?
+ * 2. Count the indegree of every vertex.
+ * 3. Queue all zero indegree vertices; repeatedly remove one, count it,
+ *    and lower the indegree of its neighbors, queueing any that reach 0.
+ * 4. Vertices on a cycle never reach indegree 0, so if the removed count
+ *    is less than V, the leftovers sit on a cycle: return true.
+ * 5. Checked against the samples, then submitted.
+ *
  * Pattern: topological sort (Kahn, BFS on indegrees).
  * Time: O(V + E)  Space: O(V)
  */
