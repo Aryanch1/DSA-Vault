@@ -1,0 +1,692 @@
+# GeeksforGeeks Solved Problems
+
+Total solved: 677 (Basic: 54, Easy: 202, Medium: 351, Hard: 70)
+
+## Basic
+
+- 1 to n Without Loop
+- Alternates in Array
+- Arithmetic Operators
+- Array or List Traversal
+- Array Search
+- Array Subset
+- Array with All Palindromes
+- Binary Search
+- Check for Power
+- Check K-th Bit
+- Count Leaves in Binary Tree
+- Count Odd and Even
+- Count Perfect Squares
+- Decision Making
+- Duplicates in Array
+- Factorial
+- First n Fibonacci using Recursion
+- First Occurence
+- GCD of Two
+- Identical Linked Lists
+- If Statement
+- Implement Stack using Array
+- Inorder Traversal
+- Largest in Array
+- Leap Year
+- Learn to Comment
+- Length of Linked List
+- Linked List End Insertion
+- Median of Array
+- Min and Max in Array
+- Palindrome String
+- Postorder Traversal
+- Power of 2
+- Preorder Traversal
+- Print GFG n times
+- Quadratic Equation Roots
+- Queue Using Array
+- Remove Spaces
+- Replace all 0's with 5
+- Reverse a String
+- Reverse Array in Groups
+- Rotate Array by One
+- Search in Linked List
+- Size of Binary Tree
+- Start Coding
+- Sum of Array
+- Sum of Natural Number Cubes
+- Sum of Natural Numbers
+- Swap Two Numbers
+- Switch Statement
+- Taking Input
+- URLify a given string
+- Value Equal to Position
+- While Loop
+
+## Easy
+
+- Adding One to Array
+- All Divisors of Number
+- All Pairs with Sum from 2 Arrays
+- Alternate Positive Negative
+- Anagram
+- Anagram Palindrome
+- Any Duplicate Within K Distance
+- Arithmetic Number
+- Armstrong Numbers
+- Array Leaders
+- Array to Linked List
+- Assign Mice Holes
+- At Least K Occurrences
+- Balanced Tree Check
+- BFS of Graph
+- Bird and Max Fruit Gathering
+- Bit Difference
+- Bitonic Point
+- BST Insert
+- Bubble Sort
+- Buildings with Sunlight
+- Bus Conductor
+- Bus Ticket Change
+- Calculator
+- Ceil in BST
+- Check for Subsequence
+- Check if Array is Max Heap
+- Check if Linked List is Circular
+- Check Sorted Array
+- Chocolate Distribution Problem
+- Closest Sum Pair Across Two Arrays
+- Common in 3 Sorted
+- Construct an array from its pair-sum array
+- Convert To Zig-Zag
+- Convert to Mirror Tree
+- Count Digits in Number
+- Count Edges in Graph
+- Count Group Occurrences
+- Count Increasing Subarrays
+- Count Set Bits
+- Count Zeros in Sorted
+- Coverage of all Zeros in a Binary Matrix
+- Delete in a Doubly Linked List
+- Delete Mid of Stack
+- Delete Middle of Linked List
+- DFS of Graph
+- Digital Root
+- Digits in Factorial
+- Duplicates in Limited Range Array
+- Equal Point in Brackets
+- Equilibrium Point
+- Express as Consecutive Number Sum
+- Extra in One of the Two Arrays
+- Factorials Less than or Equal to n
+- Find Rotation Count
+- First and Second Smallests
+- First Occurrence in Sorted
+- First Repeated Character
+- First Repeating Element
+- First Set Bit
+- Floor and Ceil in Unsorted
+- Floor in BST
+- Floor in Sorted Array
+- Fractional Knapsack
+- Frequencies in a Limited Array
+- Frequency of Element
+- Generate Binary Numbers
+- Height of Binary Tree
+- Identical Trees
+- Implement Lower Bound
+- Insert at Middle of Linked List
+- Insertion in a Doubly Linked List
+- Insertion Sort
+- Intersection of Arrays with Distinct
+- Intersection of Two Sorted Arrays
+- Intersection of Two Sorted Arrays
+- Inverted Right Angle Triangle Pattern
+- Isomorphic Strings
+- Kth from End of Linked List
+- Kth Largest in BST
+- Largest Number with One Swap
+- Largest Zigzag Sequence
+- LCM And GCD
+- Learning to be Precise
+- Leaves at Same Level or Not
+- Left View of Binary Tree
+- Level Order Traversal
+- Linked List Delete at Position
+- Longest Common Prefix of Strings
+- Make Array Beautiful
+- Matrix Boundary Traversal
+- Matrix Diagonal Traversal
+- Max Digit Sum Number in 1 to n
+- Max Gap Between Two Same
+- Max Sum Pairing with Diff Less than K
+- Max Sum Subarray of Size K
+- Max Value Permutation
+- Mean And Median of Array
+- Meeting Rooms
+- Middle of Linked List
+- Min Flips for Alternate
+- Minimum Coins of 1, 2, 5 and 10
+- Minimum Distance in Array
+- Minimum Edges Between Two Vertices
+- Minimum in BST
+- Minimum Operations to Reach n
+- Minimum Time with 2 Scanners
+- Missing And Repeating
+- Missing in Array
+- Missing in Second Array
+- Most Frequent Character
+- Move All Zeroes to End
+- Move all Negatives to End
+- Multiplication Table
+- Nearest Multiple of 10
+- Node at Given Index
+- Non Repeating Character
+- Non-Repeating Element
+- Nth Fibonacci Number
+- Nth of GP from First Two
+- Odd or Even
+- Pair With Difference
+- Pairs with Less Than K Diff
+- Palindrome Number
+- Palindrome Sentence
+- Panagram Checking
+- Parenthesis Checker
+- Path Exists Between Two Vertices
+- Perfect Numbers
+- Position of Only Set Bit
+- Prime Number
+- Product Array Puzzle
+- Queue Reversal
+- Remove duplicates from a sorted DLL
+- Remove Duplicates from Linked List
+- Remove Duplicates in Sorted Linked List
+- Remove Duplicates Sorted Array
+- Repeated Pattern Check
+- Replace with XOR of Adjacent
+- Reverse a Doubly Linked List
+- Reverse Array
+- Reverse Bits
+- Reverse Digits
+- Reverse First K of Queue
+- Reverse Linked List
+- Reverse Using Stack
+- Reverse Words
+- Right View of Binary Tree
+- Rightmost Different Bit
+- Roof Top
+- Roman to Integer
+- Root to Leaf Path Sum
+- Rotate Deque By K
+- Search in a Row-Column Sorted
+- Search in BST
+- Seating Arrangement
+- Second Largest
+- Segregate 0s and 1s
+- Selection Sort
+- Shop in Candy Store
+- Smallest Subarray Sum Greater Than x
+- Smallest Window With 0, 1 and 2
+- Solid Right Angle Triangle Pattern
+- Sort Array
+- Sort by Set Bit Count
+- Sort Two Parts Sorted
+- Sorted and Rotated Minimum
+- Sorted Insert Position
+- Split Array into Minimum Subsets
+- Square Root
+- Stickler Thief
+- Stock Buy and Sell – Max one Transaction Allowed
+- String Duplicates Removal
+- String Rotated by 2 Places
+- Substrings With Same Corners
+- Suffix Increment Updates
+- Sum 1 to n Divisors
+- Sum of All Digit Subsequences
+- Sum Of Digits
+- Swap Adjacent in Array
+- Swap diagonals
+- Symmetric Tree
+- The FizzBuzz Program
+- Third Largest
+- Three Way Partitioning
+- Toeplitz Matrix
+- Trailing Zeroes in Factorial
+- Transition Point in Sorted Binary
+- Transpose of Matrix
+- Triplets Where One is Sum of Other Two
+- Two Arrays Permutation Check
+- Two Equal Sum Subarrays
+- Two Sum - Pair with Given Sum
+- Tywin's War Strategy
+- Uncommon Characters
+- Union of Arrays with Duplicates
+- Unique Number I
+- Unoccupied Computers
+- Values with Equal Array Remainders
+- Visit Leaves with Budget
+- Wifi Range
+- XOR of Number Range
+
+## Medium
+
+- 2D Difference Array
+- 2D Submatrix Sum Queries
+- A Valid Order to Complete Tasks
+- Add Number Linked Lists
+- All Palindromic Partitions
+- All Subsets Xor Sum
+- All Unique Permutations of an array
+- Allocate Minimum Pages
+- AND In Range
+- ASCII Range Sum
+- Balancing Consonants and Vowels Ratio
+- Binary Searchable Count
+- Binary Strings with Equal Sum of Two Halves
+- Bipartite Graph
+- Bottom View of Binary Tree
+- BST to Greater Sum Tree
+- BST with Dead End
+- Case Specific Sorting of Strings
+- Celebrity Problem
+- Character at Position in Infinite String
+- Check Level Anagrams in Binary Trees
+- Check Redundant Brackets
+- Check Repeated Substring with K Replacements
+- Check Subtree
+- Check Sum String
+- Choose and Swap
+- Closest in BST
+- Coin Piles
+- Common Nodes in Two BSTs
+- Complete Binary Tree Traversal with Array Input
+- Construct a Full Binary Tree
+- Construct List using XOR Queries
+- Construct Tree from Preorder & Postorder
+- Container With Most Water
+- Count Distinct Elements in Every Window
+- Count Distinct Substrings
+- Count Indices to Balance Even and Odd Sums
+- Count Inversions
+- Count Less Than or Equal To k in Sorted Rotated
+- Count Matching Subsequences
+- Count Pairs Divisible By K
+- Count Pairs with Sum
+- Count pairs Sum in matrices
+- Count Palindromic Strings with Constraints
+- Count Paths Between Two Vertices
+- Count Paths in DAG
+- Count Prefix-Balanced Binary Strings
+- Count Set Bits in 1 to n
+- Count Sorted Digit Groupings
+- Count Subarrays with k Odds
+- Count Subarrays with XOR
+- Count Subsequences Divisible by n
+- Count Subset with Sum - Limited Size
+- Count the Number of Possible Triangles
+- Count Unique Vowel Strings
+- Count X in Range of a Sorted Array
+- Counting elements in two arrays
+- Cut Rope for Max Product
+- Cutting Binary String
+- Cycle Length in Linked List
+- Decode the String
+- Delete Nodes with Greater on Right
+- Design MinMax Queue
+- Detect Loop in Linked List
+- Dice Throw
+- Difference Check
+- Digits in N that Divide it
+- Directed Graph Cycle
+- Distance of Nearest 1 in Grid
+- Distinct Strings With One Swap
+- Divisible by 13
+- Elements in range [a, b]
+- Equalize All Prefix Sums
+- Equalize the Towers
+- Exit Point in a Matrix
+- Farthest Smaller on Right
+- Find H-Index
+- Find K Smallest Sum Pairs
+- Find the Peak Element in a 2D Matrix
+- Finding Profession
+- First and Last in Sorted
+- Flatten Linked List
+- Flip to Maximize 1s
+- Friends Pairing Problem
+- Frog Jump
+- Game with String
+- Gas Station
+- Generate All Binary
+- Generate Gray Codes
+- Generate IP Addresses
+- Generate Permutations of an array
+- Get Minimum Squares
+- Gold Mine Problem
+- Graph Diameter
+- Group Balls by Sequence
+- High Effort vs Low Effort
+- Implement Atoi
+- Implement UNDO & REDO
+- Indexes of Subarray Sum
+- Insert in Sorted Circular Linked List
+- Insert Interval
+- Interleave the First Half of the Queue with Second Half
+- Interleaved Strings
+- Intersection in Y Shaped Lists
+- K Closest in Sorted Array
+- K Closest Points to Origin
+- K Length Substrings With k-1 Distinct
+- K Sized Subarray Maximum
+- K Sum Paths
+- k Largest Elements
+- k Times Appearing Adjacent Two 1's
+- K-Closest Values
+- K-th Missing in Natural Numbers
+- K-th of Two Sorted Arrays
+- k-th Smallest in BST
+- Kadane's Algorithm
+- Knight's Tour
+- Koko Eating Bananas
+- Kth Largest in Stream
+- Kth Missing Positive in Sorted
+- Kth Smallest in Matrix
+- Largest by Concatenating Array Elements
+- Largest Divisible Subset
+- Largest Odd Squares with Limited 1s
+- Largest Subset of 1 to n with XOR n
+- Largest Subsquare Surrounded by X
+- Largest Unblocked Submatrix
+- Last Digit of a^b
+- Last Moment Before All Ants Fall Out
+- LCM Triplet
+- LCS of Three Strings
+- Leaves from Preorder of BST
+- Lexicographically Largest After K Deletions
+- Lexicographically Smallest After Removing k
+- Longest Bitonic Subarray
+- Longest Common Increasing Subsequence
+- Longest Consecutive Path in Binary tree
+- Longest Matching in Dictionary with Removals
+- Longest Repeating Character Replacement
+- Longest Span in two Binary Arrays
+- Longest Subarray Length
+- Longest Subarray Sum Divisible by K
+- Longest Subarray with Atmost Two Distinct
+- Longest Subarray With Limited Pairwise Difference
+- Longest Subarray with Majority Greater than K
+- Longest Subarray with Sum K
+- Longest Subsequence with Adjacent Diff as 1
+- Longest Substring with K Uniques
+- Longest Word with All Prefixes Present
+- Look and Say Pattern
+- M-Coloring Problem
+- Majority Element
+- Majority Element - More Than n/3
+- Make Matrix Beautiful
+- Make Strings Equal
+- Marks from Ranks
+- Max Absolute Diff of Two Subarrays
+- Max Adjacent Diffs Sum with 1 Replacements
+- Max After m Range Increments
+- Max Consecutive 1's with K Flips
+- Max DAG Edges
+- Max Dot Product with 0 Insertions
+- Max Equal Sum in 3 Stacks
+- Max People Visible in a Line
+- Max Product Subsequence of Size K
+- Max Product Subset
+- Max Profit from Two Machines
+- Max Subarray Sum by Removing At Most One
+- Max Sum Increasing Subsequence
+- Max Sum of 2 Smallest Across Subarrays
+- Max Sum Path in Two Arrays
+- Max Sum Square Sub-Matrix of Size k
+- Max Sum Subarray of Size at least K
+- Max Weighted Sum Rotation
+- Max Xor Subarray of size K
+- Maximise String Score
+- Maximize median after doing k addition operation
+- Maximize the minimum difference between k elements
+- Maximum Area Between Bars
+- Maximum Frequency with K Increments
+- Maximum Non-Adjacent Nodes Sum
+- Maximum Number of People Defeated
+- Maximum Path Sum
+- Maximum Product Subarray
+- Maximum Reachable Index Difference
+- Maximum Stone Removal
+- Maximum Subset XOR
+- Maximum Sum Combination
+- Maximum sum of elements not part of LIS
+- Maximum Weight Transformation of String
+- Median in a Row-Wise Sorted Matrix
+- Median of BST
+- Merge K Sorted Linked Lists
+- Merge Sort for Linked List
+- Merge Two Sorted Linked Lists
+- Min Add to Make Parentheses Valid
+- Min Cost to Connect Ropes
+- Min Cost To Make Two Strings Identical
+- Min Edge Movements to Connect a Graph
+- Min Edge Reversals for Path
+- Min Product Subset
+- Min Steps by Knight
+- Min Sum Pair using Digits
+- Min Swaps to Group 1s
+- Minimize Max Min Diff with Subarray Removal
+- Minimize the Heights
+- Minimum Absolute Difference In BST
+- Minimum Cost for n Characters
+- Minimum Cost Pizza Selection
+- Minimum Cost Selection
+- Minimum Cost to Connect Houses
+- Minimum Cost to cut a board into squares
+- Minimum Cost to Fill Given Weight
+- Minimum Days
+- Minimum Days to Make m Bouquets
+- Minimum Deletions for Palindrome
+- Minimum Height Roots
+- Minimum Increment or Double Operations to Convert
+- Minimum Jumps
+- Minimum Moves to Sort Permutation
+- Minimum Number of Workers
+- Minimum Operations to Connect Hospitals
+- Minimum Squares with Full Cuts
+- Minimum Steps to Halve Sum
+- Minimum Window Subsequence
+- Missing Element in Range
+- Mobile Numeric Keypad
+- Mother Vertex
+- Mountain Subarray Queries
+- Multiply Two Strings
+- N-Digit Numbers with Increasing Digits
+- nCr
+- Nearly Sorted
+- Negative Weight Cycle
+- Next element with greater frequency
+- Next Greater in Circular Array
+- Nine Divisors
+- Node and Ancestor Max Diff
+- Non-Attacking Black and White Knights
+- Not a Subset Sum
+- Nth in Concatenated Decimal String
+- Number of paths in a matrix with k coins
+- Number of Valid Parentheses
+- Number of Ways to Arrive at Destination
+- Numbers With At Least One Digit from Set
+- Numbers with Given Digit Sum
+- Optimal Strategy for Game
+- Overlapping Intervals
+- Painting the Fence
+- Palindrome Linked List
+- Partitions with Given Difference
+- Party in Town
+- Path With Minimum Effort
+- Peak in Array
+- Police and Thieves
+- Possible Words From Phone Digits
+- Postfix Evaluation
+- Power of k in factorial of n
+- Powerful Integer
+- Predecessor and Successor in BST
+- Prerequisite Tasks
+- Prime List
+- Pyramid Array with Reduce Operations
+- Pythagorean Triplet
+- Range GCD Queries
+- Range LCM Queries
+- Range Vowel Count Queries
+- Rat in Maze
+- Rat Maze With Multiple Jumps
+- Rectangle with Corners as 1 in Binary Matrix
+- Remove BST Keys Outside Range
+- Remove Consecutive Similar Balls
+- Remove K Digits
+- Replace O's with X's
+- Roll Characters of String
+- Root to Leaf Paths
+- Rotate Array
+- Rotten Oranges
+- Row with Max 1s in Rowwise Sorted
+- Safe States
+- Same Character Frequencies with One Removal
+- Search in an almost Sorted Array
+- Search in Fully Rotated Sorted 2D Matrix
+- Second Best Minimum Spanning Tree
+- Sequences where Adjacent Divide
+- Set Matrix Zeros
+- Shortest Common Supersequence
+- Shortest Safe Route in Grid
+- Smallest Diff Triplet in Three Arrays
+- Smallest Divisor
+- Smallest Non-Zero Number
+- Smallest Positive Missing
+- Smallest Window Length with All
+- Snake and Ladder Problem
+- Sort 0s, 1s and 2s
+- Sort According to Quadratic Equation
+- Sort by Absolute Difference
+- Sort in Specific Order
+- Sort Llinked List of 0s, 1s and 2s
+- Sorted Subsequence of Size 3
+- Special Keyboard
+- Split Array Subsequences
+- Stable Marriage Problem
+- Stock Buy and Sell
+- Stock Buy and Sell with Cooldown
+- Stock Span Problem
+- Stream First Non-Repeating
+- String Rotation Check
+- String stack
+- Subarray Frequency Count Queries
+- Subarrays With At Most K Distinct
+- Subarrays with Sum K
+- Subset Sum on Generated Sequence
+- Substring with Max Zero-One Diff
+- Substrings with K Distinct
+- Sum All Substrings of Number
+- Sum Nodes on Longest Path
+- Sum of Nodes in BST Range
+- Sum of Pairwise ANDs
+- Sum of Subarray Mminimums
+- Sum of Subarray Ranges
+- Sum of Subarrays
+- Sum of XORs of All Pairs
+- Swap Kth Nodes from Ends
+- Target Sum
+- Top K Frequent in Array
+- Top View of Binary Tree
+- Towers Reaching Both Stations
+- Trail of ones
+- Transform String
+- Triplets with Sum in Range
+- Two Pairs with Same Sum
+- Undirected Graph Cycle
+- Unique K-Number Sum
+- Unique Paths in a Grid
+- Vertical Tree Traversal
+- Ways To Tile A Floor
+- Ways to Express as Sum of Consecutives
+- Ways to Increase LCS by One
+- Ways to Reach Origin
+- Ways to Reach the n'th Stair
+- Wave Array
+- Weighted Job Scheduling
+- Wildcard Pattern Matching
+- Word in Grid - All Occurrences
+- Word Search
+- XOR of All Subarray XORs
+- XOR Pairs less than K
+- Your Social Network
+- Zero Sum Subarray
+- Zig-Zag Tree Traversal
+
+## Hard
+
+- Adventure in a Maze
+- Articulation Point
+- Box Stacking
+- Brackets in Matrix Chain Multiplication
+- Burning Tree
+- Chocolate Pickup II
+- Chocolates Pickup
+- Count Coprimes
+- Count Distinct Subsequences
+- Count Reverse Pairs
+- Count Spanning Trees in a Graph
+- Cut Matrix
+- Distribute Candies
+- Expression Add Operators
+- Geek in a Maze
+- Geek's Destination with Special Jump
+- Huffman Encoding
+- Implement k Queues in a Single Array
+- Josephus problem
+- Kth Smallest Number in Multiplication Table
+- Largest Rectangle with Column Swaps
+- Length of Longest Cycle in a Graph
+- Linked List Group Reverse
+- Longest Colored Path
+- Longest Increasing Path in Matrix
+- Longest Path in a Directed Acyclic Graph
+- Longest Periodic Proper Prefix
+- Longest Prefix Suffix
+- Max Circular Subarray Sum
+- Max Min Height
+- Max of Min for Every Window Size
+- Max Path Sum Between Two Leaves
+- Max Rectangle
+- Max Subarray Sum with Size in Range
+- Maximum Height Disc Stack
+- Maximum Non-Overlapping Odd Palindrome Sum
+- Maximum Overlapping Intervals
+- Maximum Sum Submatrix
+- Meeting Rooms III
+- Minimum Candy Distribution
+- Minimum Cost to Cut a Stick of length N
+- Minimum Cost to Merge Stones
+- Minimum Elements Outside Subsequences
+- Minimum Insert and Delete to Convert
+- Minimum K Consecutive Bit Flips
+- Minimum time to fulfil all orders
+- Number of BST From Array
+- Number of submatrix have sum X
+- Number of Turns in Binary Tree
+- Numbers Without d as Digit
+- Optimal binary search tree
+- Palindrome Pairs
+- Palindrome SubStrings Count
+- Remove Invalid Parentheses
+- Search for Subarray
+- Search Pattern (Rabin-Karp Algorithm)
+- Secret Cipher
+- Shortest Cycle
+- Shortest Path in 1-2 Graph
+- Shortest Path Using Atmost One Curved Edge
+- Smallest Range in K Lists
+- Smallest Window with All
+- Split Array Largest Sum
+- Subarrays with Sum in Range
+- Subsets with Products of Distinct Primes
+- Substrings With More 1s than 0s
+- Sum of Mode
+- Trapping Rain Water
+- Travelling Salesman Problem
+- Walls Coloring with K Colors
