@@ -2,8 +2,27 @@
  * LeetCode 1203. Sort Items by Groups Respecting Dependencies (Hard)
  * https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
  *
- * Two level topological sort: order the groups, and order the items inside
- * each group, honoring beforeItems edges at both levels.
+ * QUESTION
+ * There are n items, each in one of m groups (or no group). beforeItems[i]
+ * lists the items that must come before item i. Order all items so that
+ * dependencies hold AND items of the same group stay together as one block.
+ * Return any valid order, or an empty array if it is impossible.
+ *
+ * HOW I SOLVED IT (workflow)
+ * 1. Dependencies plus an ordering ask means topological sort; the group
+ *    block rule means the sort has to happen at TWO levels: groups among
+ *    themselves, and items inside each group.
+ * 2. Items with group -1 each get their own fresh group id, so every item
+ *    belongs to exactly one group.
+ * 3. Build two graphs from beforeItems: item edges pre -> i, and a group
+ *    edge group[pre] -> group[i] whenever a dependency crosses groups.
+ * 4. Topologically sort the group graph and the item graph (Kahn: repeatedly
+ *    take zero indegree nodes). If either order comes out short, a cycle
+ *    exists and the answer is an empty array.
+ * 5. Bucket the item order by group, then emit the buckets in group order;
+ *    dependencies hold inside each bucket and blocks stay together.
+ * 6. Checked against the samples, then submitted.
+ *
  * Pattern: topological sort (Kahn) applied twice.
  * Time: O(V + E)  Space: O(V + E)
  */
