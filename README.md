@@ -1,14 +1,44 @@
 # DSA Vault
 
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1200%2B-brightgreen)](https://leetcode.com/u/Aryanmouli) [![LeetCode](https://img.shields.io/badge/LeetCode-Active-orange)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active-green)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![Language](https://img.shields.io/badge/Language-Java%20%7C%20Python-blue)](https://github.com/Aryanch1/DSA-Vault)
+
 Data structures and algorithms, solved daily and organized by pattern.
-Every solution carries the problem link, the pattern it teaches, and its
-time and space complexity.
+Every solution carries the question, a step by step "how I solved it" workflow,
+the pattern it teaches, its time and space complexity, and the accepted code.
+
+> Solving Data Structures & Algorithms problems every day to sharpen problem-solving skills and prepare for technical interviews at top tech companies.
+
+---
+
+## 👋 Introduction
+
+Hi, I'm Aryanmouli Cherupalli
+
+I'm a passionate Software Engineer and AI Developer with hands-on experience in full-stack development, AI engineering, and algorithmic problem solving. I build production-grade AI systems using RAG pipelines, agentic workflows, and Claude API integrations and I solve DSA problems every single day to keep my problem-solving sharp.
+
+With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
 **LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 570+ problems solved, 13 badges including the 365 Days badge
 **GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 677+ problems solved, longest streak 160 days
 
-## Patterns
+**Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
+
+---
+
+## 📊 Progress Tracker
+
+| Platform | Problems Solved | Profile |
+|----------|----------------|---------|
+| 🟠 LeetCode | 571 | [Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟢 GeeksforGeeks | 677+ | [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,200+** | |
+
+Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
+
+---
+
+## 🗂️ Patterns
 
 | Folder | What lives here |
 | --- | --- |
@@ -22,6 +52,65 @@ time and space complexity.
 | `stacks-and-queues` | Monotonic stacks, BFS queues |
 | `searching-and-sorting` | Binary search and its variants |
 
+## 🗂️ Topics Covered
+
+| Topic | LeetCode | GFG | Difficulty |
+|-------|----------|-----|------------|
+| Arrays | ✅ | ✅ | Easy → Hard |
+| Strings | ✅ | ✅ | Easy → Hard |
+| Linked List | ✅ | ✅ | Easy → Hard |
+| Trees & BST | ✅ | ✅ | Easy → Hard |
+| Graphs | ✅ | ✅ | Medium → Hard |
+| Dynamic Programming | ✅ | ✅ | Medium → Hard |
+| Binary Search | ✅ | ✅ | Easy → Hard |
+| Stack & Queue | ✅ | ✅ | Easy → Medium |
+| Heap / Priority Queue | ✅ | ✅ | Medium → Hard |
+| Backtracking | ✅ | ✅ | Medium → Hard |
+| Sorting Algorithms | ✅ | ✅ | Easy → Medium |
+| Bit Manipulation | ✅ | ✅ | Easy → Medium |
+
+---
+
+## 📝 Solution Format
+
+Every solution file in this vault follows this structure: the problem title and link, a QUESTION section stating what the problem asks, a HOW I SOLVED IT section with the step by step workflow, the pattern, time and space complexity, and then the code.
+
+```java
+/*
+ * LeetCode 1. Two Sum (Easy)
+ * https://leetcode.com/problems/two-sum/
+ *
+ * QUESTION
+ * ...
+ *
+ * HOW I SOLVED IT (workflow)
+ * 1. ...
+ *
+ * Pattern: hash map lookup
+ * Time: O(n)  Space: O(n)
+ */
+```
+
+---
+
+## 🏆 Milestones
+
+- [x] 100 Problems Solved
+- [x] 250 Problems Solved
+- [x] 500 Problems Solved
+- [x] 800 Problems Solved
+- [x] 1000 Problems Solved
+- [ ] 1500 Problems Solved 🎯
+
+---
+
+## 🛠️ Languages Used
+
+- ☕ **Java** — Primary language
+- 🐍 **Python** — Secondary language
+
+---
+
 ## Solved log
 
 | Date | Problem | Pattern | Language |
@@ -31,7 +120,19 @@ time and space complexity.
 | 2026-12-03 | LeetCode 1203. Sort Items by Groups Respecting Dependencies | Two level topological sort | Java |
 | 2026-12-03 | GFG. M Coloring Problem | Backtracking | Java |
 
-New solutions are added daily.
+New solutions are added daily, right after they are solved.
+
+---
+
+## 🔗 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryanmouli-cherupalli/) [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-green?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Aryanch1)
+
+---
+
+## ⭐ If this helped you, give it a star!
+
+> "The only way to get better at algorithms is to solve more problems every single day."
 
 ## License
 
