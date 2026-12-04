@@ -2,8 +2,23 @@
  * GeeksforGeeks: M Coloring Problem (Medium)
  * https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1
  *
- * Can the graph be colored with at most m colors so that no edge joins two
- * vertices of the same color? Try colors vertex by vertex, undo on failure.
+ * QUESTION
+ * Given an undirected graph and m colors, decide whether the vertices can
+ * be colored so that no edge joins two vertices of the same color.
+ * Return true if a valid coloring exists, otherwise false.
+ *
+ * HOW I SOLVED IT (workflow)
+ * 1. This is a yes or no search over assignments, the classic shape for
+ *    backtracking: paint one vertex at a time and undo bad choices.
+ * 2. Build an adjacency list from the edge list.
+ * 3. For the current vertex, try every color from 1 to m that none of its
+ *    already painted neighbors uses (the safety check).
+ * 4. Paint it and move to the next vertex; if a vertex has no safe color,
+ *    step back, clear the previous vertex, and try its next color.
+ * 5. Reaching the last vertex with everything painted means a valid
+ *    coloring exists: return true. Exhausting the search returns false.
+ * 6. Checked against the samples, then submitted.
+ *
  * Pattern: backtracking with a safety check.
  * Time: O(m^V) worst case  Space: O(V)
  */
