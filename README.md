@@ -20,7 +20,7 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 
 **Author:** Aryanmouli Cherupalli
 **LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 575 problems solved, 13 badges including the 365 Days badge
-**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 717 problems solved, longest streak 160 days
+**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 727 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
 
@@ -31,8 +31,8 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
 | 🟠 LeetCode | 575| [Aryanmouli](https://leetcode.com/u/Aryanmouli) |
-| 🟢 GeeksforGeeks | 717 | [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,292** | |
+| 🟢 GeeksforGeeks | 727 | [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,302** | |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,7 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+| 2026-12-09 | GFG. Minimum Weight Cycle | Graphs, Dijkstra's Algorithm | Java |
 | 2026-12-08 | LeetCode 2256. Minimum Average Difference | Arrays, Prefix Sum | Java, Python |
 | 2026-12-08 | GFG. Minimum Spanning Tree | Graphs, Prim's Algorithm | Java |
 | 2026-12-07 | LeetCode 2086. Minimum Number of Food Buckets to Feed the Hamsters | Greedy, One Pass Scan | Java, Python |
