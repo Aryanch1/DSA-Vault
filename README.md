@@ -115,6 +115,7 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+| 2026-12-09 | LeetCode 2301. Match Substring After Replacement | Strings, String Matching | Java, Python |
 | 2026-12-09 | GFG. Minimum Weight Cycle | Graphs, Dijkstra's Algorithm | Java |
 | 2026-12-08 | LeetCode 2256. Minimum Average Difference | Arrays, Prefix Sum | Java, Python |
 | 2026-12-08 | GFG. Minimum Spanning Tree | Graphs, Prim's Algorithm | Java |
