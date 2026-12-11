@@ -19,8 +19,8 @@ I'm a passionate Software Engineer and AI Developer with hands-on experience in 
 With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 576 problems solved, 13 badges including the 365 Days badge
-**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 737 problems solved, longest streak 160 days
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 577 problems solved, 13 badges including the 365 Days badge
+**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 746 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
 
@@ -30,9 +30,9 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 576| [Aryanmouli](https://leetcode.com/u/Aryanmouli) |
-| 🟢 GeeksforGeeks | 737 | [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,313** | |
+| 🟠 LeetCode | 577| [Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟢 GeeksforGeeks | 746 | [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,323** | |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,8 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+| 2026-12-11 | LeetCode 3983. Subsequence After One Replacement | Strings | Java, Python |
+| 2026-12-11 | GFG. Graph Diameter | Graphs | Java |
 | 2026-12-10 | LeetCode 2295. Replace Elements in an Array | Arrays | Java, Python |
 | 2026-12-10 | GFG. Shortest Cycle | Graphs | Java |
 | 2026-12-09 | LeetCode 2301. Match Substring After Replacement | Strings, String Matching | Java, Python |
