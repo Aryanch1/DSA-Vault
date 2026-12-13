@@ -19,8 +19,8 @@ I'm a passionate Software Engineer and AI Developer with hands-on experience in 
 With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 578 problems solved, 13 badges including the 365 Days badge
-**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 755 problems solved, longest streak 160 days
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 579 problems solved, 13 badges including the 365 Days badge
+**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 765 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
 
@@ -30,9 +30,9 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 578|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
-| 🟢 GeeksforGeeks | 755| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,333**| |
+| 🟠 LeetCode | 579|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟢 GeeksforGeeks | 765| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,344**| |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,8 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+|2026-12-13|LeetCode 1844. Replace All Digits with Characters|Strings|Java, Python|
+|2026-12-13|GFG. Longest Cycle in Special Graph|Graphs|Java|
 |2026-12-12|LeetCode 3732. Maximum Product of Three Elements After One Replacement|Greedy|Java, Python|
 |2026-12-12|GFG. Minimum Height Roots|Leaf Peeling|Java|
 | 2026-12-11 | LeetCode 3983. Subsequence After One Replacement | Strings | Java, Python |
