@@ -17,7 +17,7 @@ Rooms are points, gates are one-way roads, and we need to find how many rooms ca
 
 ## Watch the workflow
 
-The workflow GIF is pending — it will be added to this folder as `workflow.gif`.
+![Animated workflow](workflow.gif)
 
 ## Instructions, step by step
 
