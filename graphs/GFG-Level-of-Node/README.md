@@ -12,7 +12,7 @@ You are given an undirected graph as an adjacency list and a node `x`. Starting 
 
 ## Watch the workflow
 
-> 🎬 Workflow GIF: missing (workflow.gif is not available for this folder yet).
+![Animated workflow](workflow.gif)
 
 ## Instructions, step by step
 
