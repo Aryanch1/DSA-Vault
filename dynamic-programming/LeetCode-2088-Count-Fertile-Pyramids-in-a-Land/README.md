@@ -17,7 +17,7 @@ Count all downward pyramids and upside-down pyramids made only of fertile 1 cell
 
 ## Watch the workflow
 
-The workflow GIF is pending — it will be added to this folder as `workflow.gif`.
+![Animated workflow](workflow.gif)
 
 ## Instructions, step by step
 
