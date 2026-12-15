@@ -12,7 +12,7 @@ You are given a binary matrix where `1` means farmland and `0` means forest. Eve
 
 ## Watch the workflow
 
-> 🎬 Workflow GIF: missing (not present in this folder yet).
+![Animated workflow](workflow.gif)
 
 ## Instructions, step by step
 
