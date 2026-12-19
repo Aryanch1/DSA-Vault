@@ -19,7 +19,7 @@ I'm a passionate Software Engineer and AI Developer with hands-on experience in 
 With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 584 problems solved, 13 badges including the 365 Days badge
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 585 problems solved, 13 badges including the 365 Days badge
 **GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 815 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
@@ -30,9 +30,9 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 584|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟠 LeetCode | 585|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
 | 🟢 GeeksforGeeks | 815| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,399**| |
+| **Total** | **1,400**| |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,8 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+|2026-12-19|LeetCode 1961. Check If String Is a Prefix of Array|Build the joined prefix word by word and compare lengths|Java, Python| |2026-12-19|LeetCode 1961. Check If String Is a Prefix of Array|Build the joined prefix word by word and compare lengths|Java, Python|
+|2026-12-19|GFG. Minimize the Heights|Sort, then try every split point between raised and lowered towers|Java| |2026-12-18|LeetCode 3500. Minimum Cost to Divide Array Into Subarrays|Dynamic Programming|Java, Python|
 |2026-12-18|LeetCode 3500. Minimum Cost to Divide Array Into Subarrays|Dynamic Programming|Java, Python|
 |2026-12-18|GFG. Shortest Path from Source to Destination|Graphs|Java|
 |2026-12-17|LeetCode 3872. Longest Arithmetic Sequence After Changing At Most One Element|Arrays|Java, Python|
