@@ -21,7 +21,11 @@
  * 4. This is dynamic programming: solve small pieces first and reuse
  *    their answers. Each cell only needs the diagonal cell from the row
  *    above, so the whole table never needs to be kept.
- * 7. Sample check: s1 = "acbc", s2 = "abc". The piece "bc" ends at the
+  * 5. Keep just one row. While filling it left to right, save the diagonal
+   *    value in prev before overwriting it, because the next cell needs it.
+    * 6. Track the largest cell value seen; that is the answer, because every
+     *    common piece ends at some pair of positions and was measured there.
+     * 7. Sample check: s1 = "acbc", s2 = "abc". The piece "bc" ends at the
  *    last character of both strings with length 2, and nothing longer
  *    matches, so the answer is 2. Submitted on GeeksforGeeks in Java and
  *    accepted ("Problem Solved Successfully", 1137/1137).
