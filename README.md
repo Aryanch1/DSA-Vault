@@ -19,8 +19,8 @@ I'm a passionate Software Engineer and AI Developer with hands-on experience in 
 With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 586 problems solved, 13 badges including the 365 Days badge
-**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 825 problems solved, longest streak 160 days
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 587 problems solved, 13 badges including the 365 Days badge
+**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 835 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
 
@@ -30,9 +30,9 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 586|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
-| 🟢 GeeksforGeeks | 825| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,411**| |
+| 🟠 LeetCode | 587|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟢 GeeksforGeeks | 835| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,422**| |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,8 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+|2026-12-21|LeetCode 2060. Check if an Original String Exists Given Two Encoded Strings|Dynamic programming with memoisation (two positions plus length balance)|Java, Python|
+|2026-12-21|GFG. Original Array from Prefix Sums|Prefix sums difference|Java|
 |2026-12-20|LeetCode 2104. Sum of Subarray Ranges|Monotonic stack contribution counting|Java, Python|
 |2026-12-20|GFG. Longest Common Substring|Dynamic programming on matching endings|Java|
 |2026-12-19|LeetCode 1961. Check If String Is a Prefix of Array|Build the joined prefix word by word and compare lengths|Java, Python| |2026-12-19|LeetCode 1961. Check If String Is a Prefix of Array|Build the joined prefix word by word and compare lengths|Java, Python|
