@@ -19,8 +19,8 @@ I'm a passionate Software Engineer and AI Developer with hands-on experience in 
 With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 587 problems solved, 13 badges including the 365 Days badge
-**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 835 problems solved, longest streak 160 days
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 588 problems solved, 13 badges including the 365 Days badge
+**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 845 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
 
@@ -30,9 +30,9 @@ With 1,200+ problems solved across LeetCode and GeeksforGeeks, I don't just prac
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 587|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
-| 🟢 GeeksforGeeks | 835| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,422**| |
+| 🟠 LeetCode | 588|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟢 GeeksforGeeks | 845| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,433**| |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,8 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+|2026-12-22|LeetCode 3545. Minimum Deletions for At Most K Distinct Characters|Frequency Counting, Greedy|Java, Python|
+|2026-12-22|GFG. Total Point Counts from Intervals|Difference Array, Prefix Sum|Java|
 |2026-12-21|LeetCode 2060. Check if an Original String Exists Given Two Encoded Strings|Dynamic programming with memoisation (two positions plus length balance)|Java, Python|
 |2026-12-21|GFG. Original Array from Prefix Sums|Prefix sums difference|Java|
 |2026-12-20|LeetCode 2104. Sum of Subarray Ranges|Monotonic stack contribution counting|Java, Python|
@@ -162,7 +164,7 @@ New solutions are added daily, right after they are solved.
 ## 🔗 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryanmouli-cherupalli/) [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-green?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Aryanch1)
-
+[](url)
 ---
 
 ## ⭐ If this helped you, give it a star!
@@ -172,9 +174,3 @@ New solutions are added daily, right after they are solved.
 ## License
 
 MIT, Copyright (c) 2026 Aryanmouli Cherupalli
-
- 
-
-
-
-
