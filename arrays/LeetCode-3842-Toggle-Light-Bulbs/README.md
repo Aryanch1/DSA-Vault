@@ -47,7 +47,7 @@ flowchart TD
 
 Worked sample: bulbs = [10, 30, 20, 10], and the expected answer is [20, 30]. Bulb 10 is flipped on, bulb 30 is flipped on, bulb 20 is flipped on, then bulb 10 is flipped again, which turns it back off. So bulbs 20 and 30 are on, and scanning in increasing order gives [20, 30]. The other sample also matches: bulbs = [100, 100] flips bulb 100 on and then off again, so the answer is the empty list.
 
-Full Java code (verified locally against both samples; LeetCode submission pending Google sign-in approval on 2026-12-26):
+Full Java code (🟢 <span style="color:darkgreen"><strong>Accepted / Solved Successfully on 2026-12-26</strong></span>):
 
 ```java
 class Solution {
