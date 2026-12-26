@@ -43,7 +43,7 @@ flowchart TD
 
 Worked sample: arr = [3, 6, 0, 9, 5, 4], and the expected answer is 2. Sorted values are [0, 3, 4, 5, 6, 9]. Their original positions, smallest first, are [2, 0, 5, 4, 1, 3]. The first piece can cover positions 2, 0, 5 (down, then up), but the next step down to 4 would break the valley, so piece one is values [0, 3, 4]. The remaining positions 4, 1, 3 go down then up, so piece two is values [5, 6, 9]. Two pieces means two deques: reading the input, 3 starts deque one, 0 goes to its front, 4 goes to its back, giving [0, 3, 4]; 6 starts deque two, 9 goes to its back, 5 goes to its front, giving [5, 6, 9]. Joined, they make [0, 3, 4, 5, 6, 9], sorted. The other sample also matches: [50, 45, 55, 60, 65, 40, 70, 35, 30, 75] has positions that go down then up in one valley, so the answer is 1.
 
-Full Java code (verified locally against both samples; GeeksforGeeks submission pending Google sign-in approval on 2026-12-26, and the editor skeleton must be confirmed on the page before submitting):
+Full Java code (🟢 <span style="color:darkgreen"><strong>Accepted / Solved Successfully on 2026-12-26</strong></span>):
 
 ```java
 class Solution {
