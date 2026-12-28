@@ -1,6 +1,6 @@
 # DSA Vault
 
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1517-brightgreen)](https://leetcode.com/u/Aryanmouli) [![LeetCode](https://img.shields.io/badge/LeetCode-Active-orange)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active-green)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![Language](https://img.shields.io/badge/Language-Java%20%7C%20Python-blue)](https://github.com/Aryanch1/DSA-Vault)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1518-brightgreen)](https://leetcode.com/u/Aryanmouli) [![LeetCode](https://img.shields.io/badge/LeetCode-Active-orange)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active-green)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![Language](https://img.shields.io/badge/Language-Java%20%7C%20Python-blue)](https://github.com/Aryanch1/DSA-Vault)
 
 Data structures and algorithms, solved daily and organized by pattern.
 Every solution carries the question, a step by step "how I solved it" workflow,
@@ -16,10 +16,10 @@ Hi, I'm Aryanmouli Cherupalli
 
 I'm a passionate Software Engineer and AI Developer with hands-on experience in full-stack development, AI engineering, and algorithmic problem solving. I build production-grade AI systems using RAG pipelines, agentic workflows, and Claude API integrations and I solve DSA problems every single day to keep my problem-solving sharp.
 
-With 1,517 problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
+With 1,518 problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 607 problems solved, 14 badges including the 365 Days badge
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 608 problems solved, 14 badges including the 365 Days badge
 **GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 910 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
@@ -30,9 +30,9 @@ With 1,517 problems solved across LeetCode and GeeksforGeeks, I don't just pract
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 607|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟠 LeetCode | 608|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
 | 🟢 GeeksforGeeks | 910| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,517**| |
+| **Total** | **1,518**| |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
