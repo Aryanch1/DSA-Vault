@@ -1,6 +1,6 @@
 # DSA Vault
 
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1542-brightgreen)](https://leetcode.com/u/Aryanmouli) [![LeetCode](https://img.shields.io/badge/LeetCode-Active-orange)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active-green)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![Language](https://img.shields.io/badge/Language-Java%20%7C%20Python-blue)](https://github.com/Aryanch1/DSA-Vault)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1553-brightgreen)](https://leetcode.com/u/Aryanmouli) [![LeetCode](https://img.shields.io/badge/LeetCode-Active-orange)](https://leetcode.com/u/Aryanmouli) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active-green)](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) [![Language](https://img.shields.io/badge/Language-Java%20%7C%20Python-blue)](https://github.com/Aryanch1/DSA-Vault)
 
 Data structures and algorithms, solved daily and organized by pattern.
 Every solution carries the question, a step by step "how I solved it" workflow,
@@ -16,11 +16,11 @@ Hi, I'm Aryanmouli Cherupalli
 
 I'm a passionate Software Engineer and AI Developer with hands-on experience in full-stack development, AI engineering, and algorithmic problem solving. I build production-grade AI systems using RAG pipelines, agentic workflows, and Claude API integrations and I solve DSA problems every single day to keep my problem-solving sharp.
 
-With 1,542 problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
+With 1,553 problems solved across LeetCode and GeeksforGeeks, I don't just practice algorithms to crack interviews I practice to think better as an engineer. Every problem makes me faster, cleaner, and more precise in my approach to real-world engineering challenges.
 
 **Author:** Aryanmouli Cherupalli
-**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 612 problems solved, 14 badges including the 365 Days badge
-**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 930 problems solved, longest streak 160 days
+**LeetCode:** [Aryanmouli](https://leetcode.com/u/Aryanmouli/) · 613 problems solved, 14 badges including the 365 Days badge
+**GeeksforGeeks:** [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0) · 940 problems solved, longest streak 160 days
 
 **Goal:** Solve at least 1-2 problems daily and build a strong foundation in DSA for technical interviews.
 
@@ -30,9 +30,9 @@ With 1,542 problems solved across LeetCode and GeeksforGeeks, I don't just pract
 
 | Platform | Problems Solved | Profile |
 |----------|----------------|---------|
-| 🟠 LeetCode | 612|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
-| 🟢 GeeksforGeeks | 930| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
-| **Total** | **1,542**| |
+| 🟠 LeetCode | 613|[Aryanmouli](https://leetcode.com/u/Aryanmouli) |
+| 🟢 GeeksforGeeks | 940| [aryanmov1z0](https://www.geeksforgeeks.org/profile/aryanmov1z0?tab=activity) |
+| **Total** | **1,553**| |
 
 Full solved lists: [LeetCode index](index/leetcode-solved.md) · GeeksforGeeks index coming with the backfill.
 
@@ -115,6 +115,8 @@ Every solution file in this vault follows this structure: the problem title and 
 
 | Date | Problem | Pattern | Language |
 | --- | --- | --- | --- |
+|2026-12-31|LeetCode 1791. Find Center of Star Graph|Common Node of the First Two Edges|Java, Python|
+|2026-12-31|GFG. Initial Arrangement of Cards|Queue Rotation Simulation with a Fenwick Tree|Java|
 |2026-12-30|LeetCode 2053. Kth Distinct String in an Array|Frequency Counting / Hash Map|Java, Python|
 |2026-12-30|GFG. Bridge and Torch|Sorting + Dynamic Programming|Java|
 |2026-12-29|LeetCode 3530. Maximum Profit from Valid Topological Order in DAG|DP over Subsets|Java, Python||2026-12-29|GFG. Minimum Subsets with Distinct|Frequency Counting|Java||2026-12-28|LeetCode 1351. Minimum Lights to Illuminate a Road|Arrays (Difference Array and Greedy)|Java, Python|
